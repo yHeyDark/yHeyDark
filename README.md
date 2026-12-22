@@ -5,8 +5,8 @@ Gosto de acompanhar um projeto do começo ao fim: desenhar a tela, escrever o c�
 - **Design:** interfaces, protótipos e design systems no Figma
 - **Front-end:** HTML, CSS, JavaScript e React, além de apps em Flutter
 - **Back-end:** Java com Spring Boot, C#, Node.js e PHP
-- **SQL:** MySQL e PostgreSQL
-- **Linux:** ambiente de desenvolvimento, com Git e Docker
+- **SQL:** consultas, views, procedures e triggers, com MySQL e PostgreSQL
+- **Linux:** scripts simples de automação, além de Git e Docker
 
 Sou técnico em Desenvolvimento de Sistemas e estudo Sistemas para Internet na Fatec Baixada Santista.
 
