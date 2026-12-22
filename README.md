@@ -1,51 +1,37 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Protest+Riot&pause=1041&color=FFFFFF&background=00000000&random=false&width=435&lines=Ol%C3%A1+me+chamo+Derik;Bem-vindo(a)+ao+meu+Github" alt="Typing SVG" /></a>
+<p><img src="imagens/capa.png" width="100%" alt="Prazer, eu sou o Derik. UX/UI e web design."></p>
 
-<div align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGJpNWZxNnNpZmtkYzc4YmJyd3dkajZ6MGxka2tobHp4NzRza3BsYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/pVGsAWjzvXcZW4ZBTE/giphy.gif" alt="pixel Banner" width="800" />
-</div>
+Comecei pelo código. Fiz o técnico em Desenvolvimento de Sistemas, passei pelo Senai e hoje faço Sistemas para Internet na Fatec Baixada Santista. Meus primeiros programas ainda estão por aqui: tem tabuada, jogo da forca e até um Batman desenhado com letras. Não apago nenhum, porque dá para ver o caminho.
 
-## 🦇 Sobre mim
-- 🌱 **Técnico** em Desenvolvimento de Sistemas  
-- 🎓 **Tecnólogo** em Sistemas para Internet  
-- 😄 Interesse em **Back-end**  
-- 💼 Buscando por **Projetos Interessantes**  
-- 📫 Contato: derikrocha9@gmail.com  
+Hoje meu foco é **UX/UI e web design**. Saber programar me ajuda a desenhar o que dá para construir, e a construir do jeito que foi desenhado.
 
-## 🦸‍♂️ Estatísticas
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=yHeyDark&theme=dark&locale=pt-br"/>
-</a>
-<a href="https://github.com/anuraghazra/convoychat">
-  <img height=auto align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=yHeyDark&layout=compact&langs_count=8&card_width=320&theme=dark&locale=pt-br" />
-</a>
+Gosto de entender o problema antes de abrir o Figma. Gosto de texto simples, de botão que diz o que faz e de tela que não precisa de manual. E prefiro achar meu próprio erro cedo a defender uma ideia ruim só porque ficou bonita.
 
-## 🦇 Tecnologias
-### Frontend
-<div align="center">  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" /></a>  
-<a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/adobe_illustrator-icon.svg" alt="Illustrator" height="50" /></a>  
-<a href="https://www.adobe.com/in/products/photoshop.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/photoshop-plain.svg" alt="Photoshop" height="50" /></a>  
-</div>
+- **Agora:** procurando minha primeira vaga na área e estudando motion design
+- **Desenho com:** Figma, Illustrator e Photoshop
+- **Construo com:** HTML, CSS, JavaScript, React e Flutter
+- **Também já usei:** Java, C#, Node.js, PHP, Python, MySQL e Docker
 
-### Backend
-<div align="center">  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.php.net/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/php-original.svg" alt="PHP" height="50" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://dotnet.microsoft.com/download/dotnet-framework" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/dot-net-original-wordmark.svg" alt=".NET" height="50" /></a>  
-</div>
+Quer falar comigo? [derikdev01@gmail.com](mailto:derikdev01@gmail.com)
 
-## 🦇 Visitantes
-<div align="center">
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{yHeyDark}/count.svg" /></p> 
-</div>
+## Projetos em destaque
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Protest+Riot&pause=1020&color=FFFFFF&background=00000000&random=false&width=435&lines=Obrigado+pela+aten%C3%A7%C3%A3o+!!!" alt="Typing SVG" /></a>
+<a href="https://carimbo-gamma.vercel.app/"><img src="imagens/carimbo.png" width="49%" alt="Carimbo, app de lembretes de saúde e rotina"></a>
+<a href="https://atrio-amber-two.vercel.app/"><img src="imagens/atrio.png" width="49%" alt="Átrio, app de palácio da memória"></a>
+
+**Carimbo:** app Android que responde “eu já tomei o remédio?”. [Estudo de caso](https://carimbo-gamma.vercel.app/) e [código](https://github.com/yHeyDark/Carimbo).
+
+**Átrio:** app Android que guarda o que você precisa lembrar nos cômodos da sua casa. [Projeto](https://atrio-amber-two.vercel.app/) e [código](https://github.com/yHeyDark/atrio).
+
+<a href="https://grao-e-brasa-red.vercel.app/"><img src="imagens/grao.png" width="49%" alt="Grão & Brasa, loja de cafés"></a>
+<a href="https://fluxo-dun-two.vercel.app/"><img src="imagens/fluxo.png" width="49%" alt="Fluxo, painel de um banco digital"></a>
+
+**Grão & Brasa:** loja de cafés com página de produto, guia de preparo com cronômetro e sacola. Site conceitual, de marca fictícia. [Site](https://grao-e-brasa-red.vercel.app/) e [código](https://github.com/yHeyDark/Grao-e-Brasa).
+
+**Fluxo:** banco digital com painel de gastos, metas e abertura de conta em quatro passos. Site conceitual, de marca fictícia. [Site](https://fluxo-dun-two.vercel.app/) e [código](https://github.com/yHeyDark/Fluxo).
+
+<a href="https://luantech.vercel.app"><img src="imagens/luantech.png" width="49%" alt="LuanTech, site de cursos e hardware"></a>
+<a href="https://github.com/yHeyDark/Sabesp"><img src="imagens/sabesp.png" width="49%" alt="Sabesp, sistema acadêmico de chamados de esgoto"></a>
+
+**LuanTech:** site de cursos e hardware, com painel de acessibilidade próprio. [Site](https://luantech.vercel.app) e [código](https://github.com/yHeyDark/LuanTech).
+
+**Sabesp:** sistema de chamados de esgoto, feito em equipe na faculdade e sem vínculo com a empresa. [Código](https://github.com/yHeyDark/Sabesp).
